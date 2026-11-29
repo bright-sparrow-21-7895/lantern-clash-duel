@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Clash — a two-player fighting game</title>
+<style>
+  /* Page chrome only: the game itself is drawn on the canvas. */
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #120a20;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, sans-serif;
+  }
+  #wrap {
+    text-align: center;
+  }
+  canvas {
+    display: block;
+    width: min(1280px, 96vw);
+    height: auto;
+    background: #171233;
+    box-shadow: 0 0 60px rgba(255, 176, 32, 0.25);
+    border-radius: 6px;
+  }
+  #hint {
+    color: #b9a8d8;
+    font-size: 14px;
+    margin-top: 10px;
+  }
+  #hint b { color: #ffd166; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">
+    <b>P1</b> A/D move · W jump · S block · F light · G heavy &nbsp;|&nbsp;
+    <b>P2</b> ←/→ move · ↑ jump · ↓ block · K light · L heavy &nbsp;|&nbsp;
+    Enter / click to start · R to rematch
+  </div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
